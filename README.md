@@ -23,7 +23,7 @@ Repositório destinado às atividades e projetos desenvolvidos durante a discipl
 - **Dyone Paulo** — [GitHub](https://github.com/dyonepaulo)
 - **Pablo Donato** — [GitHub](https://github.com/escobar80)
 - **Renan Monteiro** — [GitHub](https://github.com/curlyrenan)
-- **Wender Diram** — [GitHub](https://github.com/wender-dss)
+- **Wender Diran** — [GitHub](https://github.com/wender-dss)
 
 ---
 

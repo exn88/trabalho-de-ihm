@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+body{
+    background-color: #000000;
+}
+.header {
+background-color: black;
+color: white;
+padding: 10px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+.navbar a {
+color: white;
+text-decoration: none;
+margin: 0 10px;
+}
+.logo img {
+width: 65px;
+height: auto;
+display: block;
+}
+.hero h1 {
+font-family: 'Black Ops One', 'Barlow Condensed',Impact, sans-serif;
+font-size: 8rem;
+font-weight: 400;
+margin-bottom: 1rem;
+color: white;
+}

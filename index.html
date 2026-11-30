@@ -1,24 +1,26 @@
 <!doctype html>
 <html lang="pt-br">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nike Store</title>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Nike Store</title>
 
-  <link rel="stylesheet" href="css/style.css" />
-  <script src="js/script.js" defer></script>
+<link rel="stylesheet" href="style.css" />
+<script src="js/script.js" defer></script>
 </head>
 
 <body>
-  <header class="header">
-    <a href="#" class="logo">Nike</a>
+<header class="header">
+    <a href="index.html" class="logo">
+        <img src="img/logo.png" alt="Nike">
+    </a>
 
     <nav class="navbar">
-      <a href="index.html">Home</a>
-      <a href="html/sobre.html">Sobre</a>
-      <a href="html/produtos.html">Produtos</a>
-      <a href="html/avaliaçoes.html">Avaliações</a>
-      <a href="html/contato.html">Contato</a>
+    <a href="index.html">Home</a>
+    <a href="html/sobre.html">Sobre</a>
+    <a href="html/produtos.html">Produtos</a>
+    <a href="html/avaliaçoes.html">Avaliações</a>
+    <a href="html/contato.html">Contato</a>
     </nav>
 
     <div class="header-actions">
@@ -28,35 +30,42 @@
 
       <button class="menu-button" id="menu-button" aria-label="Abrir menu">
         ☰
-      </button>
+    </button>
     </div>
-  </header>
+</header>
 
-  <main>
+<main>
     <section class="hero" id="home">
-      <div class="hero-text">
-        <p class="tag">Nova Coleção</p>
-        <h1>Just do it</h1>
+    <div class="hero-text">
+        <h1>Air Max</h1>
+        <h2>Nike Air Max 90</h2>
         <p class="description">
-          Estilo, conforto e performance em uma experiência feita para quem vive em movimento.
+                O Nike Air Max é uma linha de tênis produzida pela Nike, Inc.,
+                com o primeiro modelo lançado em 1987. Os tênis Air Max são identificados por suas
+                entressolas que incorporam bolsas flexíveis de uretano preenchidas com
+                gás pressurizado, visíveis na parte externa do tênis e destinadas
+                a fornecer amortecimento à planta do pé.
         </p>
         <a href="#products" class="btn">Ver produtos</a>
       </div>
 
       <div class="hero-card">
         <img
-          src="img/logo white.png"
-          alt="Logo da Nike"
+          src="img/shoes.png"
+          alt="Air Max 90"
         />
       </div>
     </section>
+    <div class="product-card">
+      <img src="img/airmax90.png" alt="Nike Air Max 90" />
+      <h3>Nike Air Max 90</h3>
+      <p class="price">R$ 499,99</p>
+      <p class="description">
+        O Nike Air Max 90 é um tênis icônico que combina estilo e conforto. Com seu design clássico e a tecnologia Air Max, ele proporciona amortecimento excepcional para o seu dia a dia.
+      </p>
 
-    <section class="products-section" id="products">
-      <div class="section-title">
-        <p>Produtos em destaque</p>
-        <h2>Escolha seu Nike</h2>
-      </div>
-    </section>
-  </main>
-</body>
-</html>
+    <div class="cart actions">
+        <button class="cart-button">
+        Adicione ao carrinho
+        </button>
+    </div>
