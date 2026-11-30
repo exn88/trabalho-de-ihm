@@ -61,10 +61,13 @@ p{
     justify-content: space-evenly;
 }
 
+.contact-container h2{
+    font-size: 26px;
+}
+
 #canais-atendimento{
     margin: 40px;
     padding: 10px;
-    background-color: rgb(81, 78, 78);
     border-radius: 20px;
     width: 850px;
 }
@@ -72,8 +75,8 @@ p{
 .contact-box{
     display: flex;
     justify-content: flex-start;
-    padding: 10px;
-    background-color: rgb(50, 41, 30);
+    padding: 20px;
+    background-color: rgb(35, 35, 49);
     border-radius: 15px;
 }
 
@@ -88,7 +91,7 @@ p{
 #fale-conosco{
     margin: 40px;
     padding: 10px;
-    background-color: rgb(80, 77, 77);
+    background-color: rgb(35, 35, 49);
     border-radius: 20px;
     width: 850px;
 }
@@ -102,17 +105,24 @@ form{
 form input, form textarea{
     border-radius: 8px;
     padding: 10px;
+    color: rgb(255, 255, 255);
+    background-color: rgb(49, 49, 69);
+}
+
+form input:user-invalid, form textarea:user-invalid{
+    background-color: rgba(139, 29, 29, 0.309);
 }
 
 form input[type="submit"] {
     padding: 10px;
     margin-top: 30px;
-
+    background-color: goldenrod;
+    color: black;
+    font-size: 16px;
 }
 
 .container-perguntas{
     margin: 50px;
-    background-color: blueviolet;
     border-radius: 10px;
     padding: 10px;
 }
@@ -120,12 +130,11 @@ form input[type="submit"] {
 .perguntas-grid{
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-   
-    gap: 10px;
+    gap: 22px;
 }
 
 .pergunta{
-    background-color: blue;
+    background-color: rgb(35, 35, 49);
     border-radius: 10px;
-    padding: 10px;
+    padding: 20px;
 }
