@@ -109,3 +109,23 @@ form input[type="submit"] {
     margin-top: 30px;
 
 }
+
+.container-perguntas{
+    margin: 50px;
+    background-color: blueviolet;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.perguntas-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+   
+    gap: 10px;
+}
+
+.pergunta{
+    background-color: blue;
+    border-radius: 10px;
+    padding: 10px;
+}
