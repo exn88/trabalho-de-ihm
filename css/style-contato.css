@@ -90,7 +90,7 @@ p{
 
 #fale-conosco{
     margin: 40px;
-    padding: 10px;
+    padding: 30px;
     background-color: rgb(35, 35, 49);
     border-radius: 20px;
     width: 850px;
@@ -99,7 +99,6 @@ p{
 form{
     display: flex;
     flex-direction: column;
-    padding: 20px;
 }
 
 form input, form textarea{
