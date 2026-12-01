@@ -4,30 +4,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Produtos Similar Nike Run Sapatênis</title>
+    <title></title>
     <meta name="description"
         content="Uma pagina dedicada a mostrar produtos similares relacionados ao produto apresentando na pagina principal">
     <meta name="author" content="Dyone Paulo">
-    <link rel="stylesheet" href="../../css/produtos-similares.css">
+    <link rel="stylesheet" href="../css/detalhes.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
-
 
 <body>
     <div class="conteiner">
         <div class="imagem">
             <figure>
-                <img src="../../img/imagem4.png" alt="Tênis Nike Run Sapatênis preto com cabedal em tecido texturizado, visto de lado">
+                <img id="imagem" src="" alt="">
             </figure>
         </div>
         <div class="detalhamento-produto">
-            <div class="card-titulo"></div>
+            <div class="card-titulo">
+                <h1 id="nome-produto" class="texto-branco">
+                    </h3>
+                    <h3 id="preco-produto" class="texto-branco"></h3>
+            </div>
             <div class="card-detalhes">
-                <h4></h4>
+                <h4 id="descricao-produto" class="texto-branco"></h4>
             </div>
             <div class="card-compra">
 
-                <p class="titulo-tamanho">Selecione seu tamanho</p>
+                <p class="texto-branco">Selecione seu tamanho</p>
 
                 <div class="botoes-tamanho">
                     <button class="tamanho">38</button>
@@ -37,12 +40,16 @@
                     <button class="tamanho">42</button>
                     <button class="tamanho">43</button>
                 </div>
+                <div>
+                    <button class="button">ADICIONAR AO CARRINHO</button>
+                    <button class="button">VOLTAR</button>
+                </div>
 
-                <button class="btn-comprar">ADICIONAR AO CARRINHO</button>
 
             </div>
         </div>
     </div>
+    <script src="../js/detalhes.js"></script>
 </body>
 
 </html>
