@@ -26,4 +26,4 @@ function mudarSlide(direcao) {
 
 setInterval(() => {
     mudarSlide(1);
-}, 4000);
+}, 2800);
