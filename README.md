@@ -27,7 +27,7 @@ Repositório destinado às atividades e projetos desenvolvidos durante a discipl
 
 ---
 
-Desenvolvido para fins acadêmicos na disciplina de Interação Humano-Máquina (IHM).
+Desenvolvido para fins acadêmicos na disciplina de Interface Homem Máquina em Projetos de Web Sites (IHM).
 
 
 
