@@ -23,11 +23,11 @@ Repositório destinado às atividades e projetos desenvolvidos durante a discipl
 - **Dyone Paulo** — [GitHub](https://github.com/dyonepaulo)
 - **Pablo Donato** — [GitHub](https://github.com/escobar80)
 - **Renan Monteiro** — [GitHub](https://github.com/curlyrenan)
-- **Wender Diram** — [GitHub](https://github.com/wender-dss)
+- **Wender Diran** — [GitHub](https://github.com/wender-dss)
 
 ---
 
-Desenvolvido para fins acadêmicos na disciplina de Interação Humano-Máquina (IHM).
+Desenvolvido para fins acadêmicos na disciplina de Interface Homem Máquina em Projetos de Web Sites (IHM).
 
 
 

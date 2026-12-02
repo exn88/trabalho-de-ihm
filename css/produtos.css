@@ -4,8 +4,51 @@
   box-sizing: border-box;
 }
 
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+  background-color: #000;
+}
+
+.logo img {
+  width: 65px;
+  height: auto;
+  display: block;
+}
+
+.navbar {
+  display: flex;
+  gap: 28px;
+}
+
+.navbar a {
+  color: #b8b8b8;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.2s;
+}
+
+.cart-button {
+  background-color: #fff;
+  color: #000;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 8px 18px;
+  border-radius: 20px;
+  transition: background-color 0.2s;
+}
+
+.navbar a:hover {
+  color: #fff;
+}
+
 body {
-  background: linear-gradient(90deg, black, rgb(26, 26, 26), black);
+  /* background: linear-gradient(90deg, black, rgb(26, 26, 26), black); */
+  background-color: black;
   margin: auto;
   padding: 0;
 }
@@ -32,7 +75,7 @@ body {
 
 .destaque-subtitulo {
   background-color: rgb(57, 57, 57);
-  color: orange;
+  color: white;
   padding: 4px 4px 1px 4px;
   border-radius: 4px;
   display: inline-flex;
@@ -59,20 +102,26 @@ body {
   height: auto;
   flex-shrink: 0;
   /*impede que os produtos diminuam de tamanho para caber no espaço disponivel*/
-  width: 290px;
+  width: 400px;
+  border-bottom: 1px solid rgb(60, 59, 59);
 }
 
 .botao {
   margin: auto;
   background-color: black;
-  color: orange;
-  border: 1px solid orange;
+  color: white;
+  border: 1px solid white;
   border-radius: 12px;
-  font-size: 15px;
+  font-size: 20px;
   height: 30px;
   text-align: center;
   justify-content: center;
   margin-right: 0;
+}
+
+.botao:hover {
+  background-color: white;
+  color: black;
 }
 
 .produto {
@@ -82,37 +131,39 @@ body {
 }
 
 .rodape-produto {
-  padding: 5px;
+  padding: 5px 37px;
   display: inline-flex;
   justify-content: space-around;
   width: 100%;
 }
 
 .preco {
-  color: orange;
+  color: white;
+  background-color: rgb(57, 57, 57);
+  width: fit-content;
+  padding: 4px;
+}
+
+#botao-voltarid {
+  display: flex;
+  justify-content: center;
 }
 
 .botao-voltar {
-  background-color: orange;
-  border-radius: 12px;
+  background-color: rgb(250, 250, 250);
+  border-radius: 16px;
   font-weight: bold;
+  width: fit-content;
+  font-size: 25px;
+  margin-top: 10px;
+  border: 1px solid white;
 }
 
-.conteiner {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  min-height: 100vh;
+.botao-voltar:hover {
+  background-color: black;
+  color: white;
 }
 
-.imagem {
-background-color: aliceblue;
-min-height: 100vh;
-}
-.imagem img {
-  
-  object-fit: cover;
-  width: 600px;
-  height: auto;
-  background: rgb(18, 18, 18);
-  box-shadow: rgb(18, 18, 18) 0px 0px 7px;
+.info-produto h3 {
+  font-size: 25px;
 }
