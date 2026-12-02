@@ -1,73 +1,172 @@
-@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap');
 
-.titulo h1 {
-    font-family: "Black Ops One", system-ui;
-    font-weight: 400;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 5%;
+  background-color: #000;
+  font-family: 'Cabin', sans-serif;
+  position: fixed;
+  width: 100%;
+}
+
+.logo img {
+  width: 65px;
+  height: auto;
+  display: block;
+}
+
+.navbar {
+  display: flex;
+  gap: 28px;
+}
+
+.navbar a {
+  color: #b8b8b8;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.2s;
+}
+
+.cart-button {
+  background-color: #fff;
+  color: #000;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 8px 18px;
+  border-radius: 20px;
+  transition: background-color 0.2s;
+    font-family: 'Cabin', sans-serif;
+}
+
+.navbar a:hover {
+  color: #fff;
+}
+
+
 body {
-    background-color: black;
-    margin: auto;
-    padding: 0;
+    background: black;
+    font-family: Arial, sans-serif;
 }
 
 .conteiner {
+    background: linear-gradient(0deg, black, rgb(26, 26, 26), black);
     display: grid;
     grid-template-columns: 60% 40%;
     min-height: 100vh;
 }
 
 .imagem {
-    background: linear-gradient(90deg, black, rgb(26, 26, 26), black);
-    min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    border-right: 1px solid rgb(60, 59, 59);
+    background: #111;
+    border-right: 1px solid #383838;
+        background: linear-gradient(0deg, black, rgb(26, 26, 26), black);
 
+}
+
+.imagem figure {
+    width: 85%;
 }
 
 .imagem img {
-    object-fit: cover;
-    width: 600px;
+    width: 100%;
     height: auto;
-    background: rgb(18, 18, 18);
-    box-shadow: rgb(18, 18, 18) 0px 0px 7px;
+    object-fit: contain;
+    display: block;
 }
 
 .detalhamento-produto {
-    min-height: 100vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    gap: 20px;
-    padding: 20px;
-    border-left: 1px solid rgb(60, 59, 59);
+    padding: 40px;
+    gap: 30px;
 }
 
 .texto-branco {
-    color: white;
+    color: #fff;
 }
 
-.botoes-tamanho {
-    display: grid;
-    grid-template-columns: repeat(3, 15%);
-    gap: 5px;
-    justify-content: center;
+.card-titulo {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.card-titulo h1 {
+    font-size: 32px;
+}
+
+.card-titulo h3 {
+    font-size: 23px;
+    color: #fff;
+}
+
+.card-detalhes {
+    line-height: 1.6;
+    color: #ccc;
+}
+
+.card-detalhes h4 {
+    font-size: 16px;
+    font-weight: normal;
 }
 
 .card-compra {
     display: flex;
     flex-direction: column;
-    text-align: center;
+    gap: 15px;
+}
+
+.botoes-tamanho {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.tamanho {
+    padding: 12px;
+    background: transparent;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tamanho:hover {
+    background: #fff;
+    color: #000;
+    border-color: #fff;
+}
+
+.acoes {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
 }
 
 .button {
-    background-color: rgb(57, 57, 57);
-    color: orange;
-    padding: 4px 4px 1px 4px;
-    border-radius: 4px;
-    display: inline-flex;
-    justify-content: center;
+    padding: 14px 20px;
+    background: #fff;
+    color: #000;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
 }
 
+.button:hover {
+    background: #ccc;
+    transform: translateY(-2px);
+}
