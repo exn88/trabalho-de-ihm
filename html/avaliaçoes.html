@@ -16,65 +16,142 @@
       </a>
       <a href="../html/contato.html">
         <button class="botao">Contato</button>
-        <a href="../html/produtos.html">
+      </a>
+      <a href="../html/produtos-similares-home.html">
         <button class="botao">Produtos</button>
       </a>
     </nav>
+
     <main>
       <section>
         <h1>OPINIÕES DOS CLIENTES</h1>
-        <div class="lista-avaliaçoes">
-          <div class="avaliaçoes">
-            <h2>Neymar dos Santos</h2>
-            <p>Serviu direitinho !</p>
-            <p>★★★★★</p>
+/*Para representar os usuários das avaliações, utilizei SVG, que permite criar desenhos vetoriais através de códigos.
+ Nesse caso, criei um ícone simples de perfil utilizando um círculo para a cabeça e um path para representar o corpo, 
+ evitando depender de imagens externas para os avatares.*/
+
+        <div class="lista-avaliacoes" id="lista-avaliacoes">
+          <div class="avaliacao-item">
+            <div class="ava-topo">
+              <div class="ava-avatar">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <circle cx="12" cy="8" r="4"></circle>
+                  <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"></path>
+                </svg>
+              </div>
+              <div class="ava-info">
+                <span class="ava-nome">Neymar dos Santos</span>
+                <div class="ava-estrelas">★★★★★</div>
+              </div>
+            </div>
+            <p class="ava-texto">Serviu direitinho !</p>
           </div>
-          <div class="avaliaçoes">
-            <h2>Enrico Nunes</h2>
-            <p>Meu tio me deu um desse, muito desconfortável, prexta nam.</p>
-            <p>★★★★✩</p>
+
+          <div class="avaliacao-item">
+            <div class="ava-topo">
+              <div class="ava-avatar">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <circle cx="12" cy="8" r="4"></circle>
+                  <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"></path>
+                </svg>
+              </div>
+              <div class="ava-info">
+                <span class="ava-nome">Enrico Nunes</span>
+                <div class="ava-estrelas">★✩✩✩✩</div>
+              </div>
+            </div>
+            <p class="ava-texto">
+              Meu tio me deu um desse, muito desconfortável, prexta nam.
+            </p>
           </div>
-          <div class="avaliaçoes">
-            <h2>Cristionaldinho Fenomenúcho</h2>
-            <p>Da pra dar uma brincada com esse !</p>
-            <p>★★★✩✩</p>
+
+          <div class="avaliacao-item">
+            <div class="ava-topo">
+              <div class="ava-avatar">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <circle cx="12" cy="8" r="4"></circle>
+                  <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"></path>
+                </svg>
+              </div>
+              <div class="ava-info">
+                <span class="ava-nome">Cristionaldinho Fenomenúcho</span>
+                <div class="ava-estrelas">★★★✩✩</div>
+              </div>
+            </div>
+            <p class="ava-texto">Da pra dar uma brincada com esse !</p>
           </div>
-          <div class="avaliaçoes">
-            <h2>Erick greatest of all time</h2>
-            <p>*passinho do jamal*</p>
-            <p>★★★★★</p>
+
+          <div class="avaliacao-item">
+            <div class="ava-topo">
+              <div class="ava-avatar">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <circle cx="12" cy="8" r="4"></circle>
+                  <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"></path>
+                </svg>
+              </div>
+              <div class="ava-info">
+                <span class="ava-nome">Erick greatest of all time</span>
+                <div class="ava-estrelas">★★★★★</div>
+              </div>
+            </div>
+            <p class="ava-texto">*passinho do jamal*</p>
           </div>
         </div>
       </section>
     </main>
-    <div class="imagens">
-      <img src="../img/ebook n ike.png" alt="ebook">
-      <img src="../img/mulher nike.png" alt="mulher">
-    </div>
-    <section class="av-form">
-        <h2>DEIXE SUA AVALIAÇÃO</h2>
-        <form id="form-ava">
-          <label for="nome"> SEU NOME:</label>
-          <input
-          type="text"
-          id="nome"
-          placeholder="Digite seu nome">
-          <label for="nota"> SUA NOTA:</label>
-          <select id="nota">
-            <option value="5"> 5 estrelas</option>
-             <option value="4"> 4 estrelas</option>
-              <option value="3"> 3 estrelas</option>
-               <option value="2"> 2 estrelas</option>
-                <option value="1"> 1 estrela</option>
-              </select>
-              <label for="comentario">SEU COMENTÁRIO:</label>
-              <textarea id="comentario" placeholder="Conte um pouco sobre sua experiência...">
-</textarea>
-<button type="submit">Enviar avaliação</button>
-        </form>
-     </section>
-    <script src="/js/script.js"></script>
-     
-  </body>
 
+    <div class="imagens">
+      <img src="../img/ebook n ike.png" alt="ebook" />
+      <img src="../img/mulher nike.png" alt="mulher" />
+    </div>
+
+    <section class="av-form">
+      <h2>DEIXE SUA AVALIAÇÃO</h2>
+      <form
+        id="form-ava"
+        action="https://formsubmit.co/nikefake@gmail.com"
+        method="POST"
+      >
+        <label for="nome">SEU NOME:</label>
+        <input type="text" id="nome" placeholder="Digite seu nome" required />
+
+        <label for="nota">SUA NOTA:</label>
+        <select id="nota">
+          <option value="5">5 estrelas</option>
+          <option value="4">4 estrelas</option>
+          <option value="3">3 estrelas</option>
+          <option value="2">2 estrelas</option>
+          <option value="1">1 estrela</option>
+        </select>
+
+        <label for="comentario">SEU COMENTÁRIO:</label>
+        <textarea
+          id="comentario"
+          placeholder="Conte um pouco sobre sua experiência..."
+          required
+        ></textarea>
+
+        <button type="submit">Enviar avaliação</button>
+      </form>
+    </section>
+  </body>
 </html>
