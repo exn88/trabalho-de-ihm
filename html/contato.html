@@ -6,10 +6,14 @@
     <title>Contato</title>
 
     <link rel="stylesheet" href="../css/style.css" />
-    <link rel="stylesheet" href="../css/style-contato.css" />
+    <link rel="stylesheet" href="../css/contato.css" />
   </head>
   <body>
     <header class="header">
+      <a href="../index.html" class="logo">
+        <img src="../img/logo.png" alt="Nike">
+      </a>
+
       <nav class="navbar">
         <a href="../index.html">Home</a>
         <a href="sobre.html">Sobre</a>
@@ -39,20 +43,53 @@
         </div>
         
         <div id="fale-conosco">
-          <h2>Fale conosco</h2> <!--botar tipo pisca pisca with a faint glow mayybe-->
+          <h2>Fale conosco</h2>
           <p>Preencha formulário abaixo e retornaremos em até 2 dias úteis</p>
-          <form action="mailto:suporte@nike.com" method="POST" enctype="text/plain">
+          <form id="formulario" action="mailto:suporte@nike.com" method="POST" enctype="text/plain">  
               <label for="nome">Nome</label>
               <input type="text" id="nome" name="nome" placeholder="Digite seu nome aqui" required>
 
               <label for="emil">Email</label>
-              <input type="email" id="email" name="email" placeholder="Digite seu email aqui" required>
+              <input type="email" id="email" name="email" placeholder="email@exemplo.com" required>
 
               <label for="mensagem">Mensagem</label>
               <textarea id="mensagem" name="mensagem" placeholder="Digite sua mensagem aqui" required></textarea>
 
-              <input type="submit" value="enviar">
+              <input type="submit" value="enviar mensagem">
           </form>
+        </div>
+      </div>
+      <hr style="color: rgb(40, 44, 49);">
+      <div class="container-perguntas">
+        <h1>Dúvidas Frequentes</h1>
+        <p style="line-height: 10px; font-size: 20px;">Encontre respostas rápidas para perguntas comuns de nossos clientes e parceiros.</p>
+        <div class="perguntas-grid">
+          <div class="pergunta">
+            <h2>quais o horário de atendimento?</h2>
+            <p>Nosso atendimento telefônico e via chat funciona de segunda a sexta-feita, das 8h às 20h. O suporte
+              via e-mail e envio de tíquetes críticos monitorados funcionam 24 horas por dia, 7 dias por semana.
+            </p>
+          </div>
+
+          <div class="pergunta">
+            <h2>Quais as formas de pagamento?</h2>
+            <p>Aceitamos todos os principais cartões de crédito (Visa, Mastercard, Elo, Amex) com parcelamento em até 12 vezes, além 
+              de Pix com aprovação imediata e Boleto Bancário faturado para empresas.
+            </p>
+          </div>
+
+          <div class="pergunta">
+            <h2>Como acompanhar meu pedido</h2>
+            <p>Assim que sua compra for processada, você recebera um código de rastreamento por e-mail.
+            </p>
+          </div>
+
+          <div class="pergunta">
+            <h2>Vocês oferecem suporte para integração técnica?</h2>
+            <p>Sim! Nossos planos corporativos incluem suporte dedicado de engenheiros de soluções para auxiliar na integração 
+              de nossas APIs com seus sistemas internos.
+            </p>
+          </div>
         </div>
       </div>
       

@@ -1,0 +1,160 @@
+/*feito por pablo*/
+@import url("https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap");
+
+body{
+    background-color: black;
+    color: aliceblue;
+    margin:auto;
+    padding:auto;
+}
+
+.header{
+     display: flex;
+     height: 100px;
+     background-color: black;
+     align-items: center;
+     justify-content: center;
+     position: relative;
+}
+
+.logo{
+    position: absolute;
+    left: 30px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+}
+
+.navbar a {
+    color: #b8b8b8;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.logo img {
+    display: block;
+    height: auto;
+    width: 65px;
+}
+
+.navbar a:hover {
+    color: #fff;
+}
+
+h1{
+    font-size: 45px;
+}
+
+p{
+    font-size: large;
+}
+
+#middle-text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 50px;
+    line-height: 15px;
+}
+
+#a24-7{
+    padding: 8px;
+    color: rgb(196, 195, 195);
+    border:1px solid rgb(80, 80, 80);
+    border-radius: 50px;
+}
+
+.contact-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.contact-container h2{
+    font-size: 26px;
+}
+
+#canais-atendimento{
+    margin: 40px;
+    padding: 10px;
+    border-radius: 20px;
+    width: 850px;
+}
+
+.contact-box{
+    display: flex;
+    justify-content: flex-start;
+    padding: 20px;
+    background-color: rgb(30, 30, 30);
+    border-radius: 15px;
+}
+
+#canais-atendimento a{
+    display: block;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+    line-height: 20px;
+}
+
+#fale-conosco{
+    margin: 40px;
+    padding: 30px;
+    background-color: rgb(30, 30, 30);
+    border-radius: 20px;
+    width: 850px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+}
+
+form input, form textarea{
+    border-radius: 8px;
+    padding: 10px;
+    color: rgb(1, 1, 1);
+    background-color: rgb(246, 246, 249);
+}
+
+form input:user-invalid, form textarea:user-invalid{
+    background-color: #fecaca; 
+}
+
+form input[type="submit"]{
+    padding: 10px;
+    margin-top: 30px;
+    background-color: #ede5e5;
+    color: black;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    transition: all 0.1s ease;
+}
+
+form input[type="submit"]:hover{
+    transform: scale(1.02);
+    background-color: #bbb6b6;
+}
+
+.container-perguntas{
+    margin: 50px;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.perguntas-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+}
+
+.pergunta{
+    background-color: rgb(30, 30, 30);
+    border-radius: 10px;
+    padding: 20px;
+}
