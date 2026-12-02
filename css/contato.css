@@ -1,11 +1,12 @@
 /*feito por pablo*/
-@import url("https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap");
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
 
 body{
     background-color: black;
-    color: aliceblue;
+    color: white;
     margin:auto;
     padding:auto;
+    font-family: 'Montserrat', sans-serif;
 }
 
 .header{
@@ -15,6 +16,7 @@ body{
      align-items: center;
      justify-content: center;
      position: relative;
+     margin: 0px;
 }
 
 .logo{
@@ -47,10 +49,12 @@ body{
 
 h1{
     font-size: 45px;
+    font-weight: 800;
 }
 
 p{
     font-size: large;
+    font-weight: 400;
 }
 
 #middle-text{
@@ -101,6 +105,10 @@ p{
     line-height: 20px;
 }
 
+i{
+    padding-right: 10px;
+}
+
 #fale-conosco{
     margin: 40px;
     padding: 30px;
@@ -112,6 +120,12 @@ p{
 form{
     display: flex;
     flex-direction: column;
+}
+
+label{
+    font-size: 16px;
+    margin-bottom: 5px;
+    font-weight: 500;
 }
 
 form input, form textarea{
@@ -127,18 +141,26 @@ form input:user-invalid, form textarea:user-invalid{
 
 form input[type="submit"]{
     padding: 10px;
-    margin-top: 30px;
+    margin-top: 0px;
     background-color: #ede5e5;
     color: black;
     font-size: 16px;
     cursor: pointer;
     border: none;
     transition: all 0.1s ease;
+    font-weight: 600;
 }
 
 form input[type="submit"]:hover{
     transform: scale(1.02);
     background-color: #bbb6b6;
+}
+
+#erro{
+    color: #dc2626;
+    font-size: 16px;
+    margin-top: 15px;
+    margin-bottom: 10px;
 }
 
 .container-perguntas{

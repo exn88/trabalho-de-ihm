@@ -3,10 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Contato</title>
-
+    <title>Entre em contato | Nike</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="stylesheet" href="../css/style.css" />
     <link rel="stylesheet" href="../css/contato.css" />
+    <script src="../js/contato.js" defer></script>
   </head>
   <body>
     <header class="header">
@@ -16,9 +18,9 @@
 
       <nav class="navbar">
         <a href="../index.html">Home</a>
-        <a href="sobre.html">Sobre</a>
         <a href="produtos.html">Produtos</a>
         <a href="avaliaçoes.html">Avaliações</a>
+        <a href="sobre.html">Sobre</a>
         <a href="contato.html">Contato</a>
       </nav>
     </header>
@@ -37,25 +39,32 @@
         <div id="canais-atendimento">
           <h2>Canais de atendimento</h2>
           <p>Nossas equipes de atendimento estão sempre prontas para te atender em qualquer uma de nossas linhas de suporte.</p>
-          <a href="tel:+551140028922" class="contact-box">Telefone <br> 11 4002-8922</a><br>
-          <a href="mailto:suporte@nike.com" class="contact-box">E-mail <br> suporte@nike.com</a>
-          <p class="contact-box">Endereço<br>Av.Paulista, 1000 - São Paulo, SP</p>
+          
+            <a href="tel:+551140028922" class="contact-box"><i class="fas fa-phone"></i> 
+            Telefone<br>11 4002-8922</a><br>
+          
+            <a href="mailto:suporte@nike.com" class="contact-box"><i class="fas fa-envelope"> </i>
+            E-mail<br>suporte@nike.com</a><br>
+
+            <a class="contact-box"><i class="fas fa-map-marker-alt"></i>
+            Endereço<br>Av.Paulista, 1000 - São Paulo, SP</a>
         </div>
-        
-        <div id="fale-conosco">
-          <h2>Fale conosco</h2>
-          <p>Preencha formulário abaixo e retornaremos em até 2 dias úteis</p>
-          <form id="formulario" action="mailto:suporte@nike.com" method="POST" enctype="text/plain">  
-              <label for="nome">Nome</label>
-              <input type="text" id="nome" name="nome" placeholder="Digite seu nome aqui" required>
 
-              <label for="emil">Email</label>
-              <input type="email" id="email" name="email" placeholder="email@exemplo.com" required>
+      <div id="fale-conosco">
+        <h2>Fale conosco</h2>
+        <p>Preencha formulário abaixo e retornaremos em até 2 dias úteis</p>
+        <form id="formulario">  
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome aqui">
 
-              <label for="mensagem">Mensagem</label>
-              <textarea id="mensagem" name="mensagem" placeholder="Digite sua mensagem aqui" required></textarea>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="email@exemplo.com">
 
-              <input type="submit" value="enviar mensagem">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" placeholder="Digite sua mensagem aqui"></textarea>
+
+            <p id="erro"></p>
+            <input type="submit" value="enviar mensagem">
           </form>
         </div>
       </div>
@@ -65,7 +74,7 @@
         <p style="line-height: 10px; font-size: 20px;">Encontre respostas rápidas para perguntas comuns de nossos clientes e parceiros.</p>
         <div class="perguntas-grid">
           <div class="pergunta">
-            <h2>quais o horário de atendimento?</h2>
+            <h2>qual o horário de atendimento?</h2>
             <p>Nosso atendimento telefônico e via chat funciona de segunda a sexta-feita, das 8h às 20h. O suporte
               via e-mail e envio de tíquetes críticos monitorados funcionam 24 horas por dia, 7 dias por semana.
             </p>
