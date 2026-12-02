@@ -63,8 +63,6 @@ body {
     min-height: 100vh;
 }
 
-/* IMAGEM DO PRODUTO */
-
 .imagem {
     display: flex;
     justify-content: center;
@@ -85,8 +83,6 @@ body {
     object-fit: contain;
     display: block;
 }
-
-/* INFORMAÇÕES DO PRODUTO */
 
 .detalhamento-produto {
     display: flex;
@@ -115,8 +111,6 @@ body {
     color: #fff;
 }
 
-/* DESCRIÇÃO */
-
 .card-detalhes {
     line-height: 1.6;
     color: #ccc;
@@ -126,8 +120,6 @@ body {
     font-size: 16px;
     font-weight: normal;
 }
-
-/* COMPRA */
 
 .card-compra {
     display: flex;
@@ -177,22 +169,4 @@ body {
 .button:hover {
     background: #ccc;
     transform: translateY(-2px);
-}
-
-/* TELAS MENORES */
-
-@media (max-width: 768px) {
-    .conteiner {
-        grid-template-columns: 1fr;
-    }
-
-    .imagem {
-        min-height: 350px;
-        border-right: none;
-        border-bottom: 1px solid #383838;
-    }
-
-    .detalhamento-produto {
-        padding: 30px 20px;
-    }
 }
